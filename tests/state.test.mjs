@@ -72,3 +72,39 @@ test('without a guess from the browser nothing is guessed', () => {
   fresh({ residence: 'ARG', passports: ['ARG'] });
   assert.equal(S.guessing(), false);
 });
+
+test('a link from a country page picks that country, and it is no longer a guess', () => {
+  browser('es-AR');
+  fresh();
+  assert.equal(S.pick('deu'), true);
+  assert.equal(S.a.residence, 'DEU');
+  assert.deepEqual(S.a.passports, ['DEU']);
+  assert.equal(S.residenceTouched, true);
+  assert.equal(S.guessing(), false);
+});
+
+test('a link to another country starts at the first step and keeps the passports the visitor chose', () => {
+  fresh({ residence: 'ARG', passports: ['ARG', 'ITA'] });
+  S.passportsTouched = true;
+  S.step = 3;
+  S.maxStep = 3;
+  S.pick('BRA');
+  assert.equal(S.a.residence, 'BRA');
+  assert.equal(S.step, 1);
+  assert.deepEqual(S.a.passports, ['ARG', 'ITA']);
+});
+
+test('a link to the same country keeps the step, and the passports follow the country of birth', () => {
+  fresh({ residence: 'ESP', sameBirth: false, birth: 'ARG', passports: [] });
+  S.step = 2;
+  S.pick('ESP');
+  assert.equal(S.step, 2);
+  assert.deepEqual(S.a.passports, ['ARG']);
+});
+
+test('a link with a country the site does not know changes nothing', () => {
+  fresh({ residence: 'ARG', passports: ['ARG'] });
+  for (const id of ['XXX', '', null, undefined, '__proto__', 'constructor']) assert.equal(S.pick(id), false);
+  assert.equal(S.a.residence, 'ARG');
+  assert.equal(S.residenceTouched, false);
+});

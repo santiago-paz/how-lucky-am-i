@@ -1,0 +1,129 @@
+/* The country pages (country/<name>/ and es/pais/<name>/, made by scripts/build-pages.mjs). They load tokens, base and
+   components, and only this file on top, so they stay light and need no script. The colors keep their meaning from
+   docs/design.md: emerald for the people a typical person is ahead of, violet for the country's typical person and its
+   people, cyan for what you can press. Gold means "you" on the report; here it only marks a rough estimate, as the
+   report's quality dots do. */
+@layer scenes {
+  .cp main { padding-top: var(--bar-h); }
+
+  /* ---------- the opening ---------- */
+  .cp-hero { padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(3rem, 7vw, 5.5rem); }
+  .cp-hero h1 { font-size: var(--t-2xl); font-stretch: 90%; max-width: 20ch; }
+  .cp-verdict { display: flex; align-items: center; gap: clamp(1.25rem, 5vw, 3rem); margin-block: clamp(2rem, 5vw, 3.25rem); }
+  .cp-crowd { flex: none; display: grid; grid-template-columns: repeat(10, 1fr); gap: clamp(3px, 0.6vw, 5px); width: clamp(7.25rem, 26vw, 12.5rem); }
+  .cp-crowd i { display: block; aspect-ratio: 1; border-radius: 50%; background: var(--surface-3); }
+  .cp-crowd i.b { background: var(--ahead); }
+  .cp-crowd i.t { background: transparent; box-shadow: inset 0 0 0 2px var(--context), 0 0 0 2px var(--bg); transform: scale(1.35); }
+  .cp-place { display: grid; gap: 0.5rem; min-width: 0; }
+  .cp-who { font-size: var(--t-base); font-weight: 650; color: var(--ink-2); }
+  /* the figure: the more exclusive the group, the narrower it is set (the width comes from the page, as on the report) */
+  .cp-fig { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.2em; font-size: clamp(3rem, 1.6rem + 7vw, 7.5rem); font-weight: 780; line-height: 0.9; letter-spacing: -0.035em; }
+  .cp-pre { font-size: max(0.32em, var(--t-sm)); font-weight: 650; letter-spacing: 0; color: var(--ink-2); font-stretch: 100%; white-space: nowrap; }
+  .cp-n { white-space: nowrap; }
+  .cp-sym { font-size: 0.5em; font-weight: 700; color: var(--ink-2); margin-left: 0.06em; }
+  .cp-of { font-size: var(--t-sm); color: var(--ink-3); max-width: 24ch; }
+  .cp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); margin-top: var(--space-6); }
+  .cp-actions .small { max-width: 38ch; }
+
+  /* ---------- the scenes below ---------- */
+  .cp-scene { padding-block: clamp(3.5rem, 8vw, 6.5rem); border-top: 1px solid var(--line); }
+  .cp-scene h2 { font-size: var(--t-xl); font-stretch: 92%; max-width: 26ch; margin-bottom: var(--space-4); }
+
+  /* where the country's people sit among everyone alive */
+  .cp-chart { margin-block: var(--space-6) var(--space-5); padding: clamp(1rem, 3vw, 1.75rem) clamp(1rem, 3vw, 1.75rem) clamp(0.75rem, 2vw, 1.25rem); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-l); max-width: 60rem; }
+  .cp-plot svg { display: block; width: 100%; height: clamp(8.5rem, 24vw, 13rem); overflow: visible; }
+  .cp-bars rect { fill: var(--series-2); }
+  .cp-even { stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 3 5; vector-effect: non-scaling-stroke; }
+  .cp-tick-w { stroke: var(--ink-faint); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .cp-tick-c { stroke: var(--context); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+  /* one column per group, the full height, for the browser's tooltip; the column under the pointer lights up */
+  .cp-hits rect { fill: transparent; }
+  .cp-hits rect:hover { fill: rgb(238 241 255 / 0.07); }
+  .cp-marks { position: relative; height: 1.9rem; font-size: var(--t-xs); color: var(--ink-3); }
+  .cp-mark { position: absolute; top: 0.45rem; white-space: nowrap; line-height: 1.2; }
+  /* The label over the country's median sits in the flow, so a long name on two or three lines pushes the plot down
+     instead of out of the card. `left` still places it along the axis. */
+  .cp-marks-top { height: auto; min-height: 1.9rem; display: flex; align-items: flex-end; padding-bottom: 0.35rem; }
+  .cp-marks-top .cp-mark { position: relative; top: auto; white-space: normal; width: max-content; max-width: 11rem; }
+  .cp-marks-top .mid { text-align: center; }
+  .cp-marks-top .end { text-align: right; }
+  .cp-mark b { white-space: nowrap; }
+  .cp-mark.mid { transform: translateX(-50%); }
+  .cp-mark.end { transform: translateX(-100%); }
+  .cp-mark b { color: var(--ink); font-weight: 650; }
+  .cp-mark-c, .cp-mark-c b { color: var(--context); }
+  /* the edge labels sit on a row of their own below the world median, so the two never touch on a phone */
+  .cp-marks-bottom { height: 3.4rem; }
+  .cp-marks-bottom .start, .cp-marks-bottom .end { top: 1.95rem; }
+  .cp-chart figcaption { margin-top: var(--space-2); }
+
+  .cp-facts { display: grid; gap: var(--space-3); max-width: var(--measure); font-family: var(--font-read); font-size: var(--t-read); line-height: 1.55; color: var(--ink-2); }
+  .cp-facts li { position: relative; padding-left: 1.1rem; }
+  .cp-facts li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--context); }
+  .cp-note { margin-top: var(--space-5); }
+
+  /* tables: the same look as the report's */
+  .cp-table { margin-top: var(--space-5); max-width: 44rem; }
+  .cp-table summary { width: fit-content; padding-block: 0.7rem; color: var(--accent); font-weight: 650; font-size: var(--t-sm); cursor: pointer; }
+  .cp-table summary:hover { color: #8adcff; }
+  /* a chevron says the numbers open and close; it turns when they are open */
+  .cp-table summary { list-style: none; }
+  .cp-table summary::-webkit-details-marker { display: none; }
+  .cp-table summary::after { content: ""; display: inline-block; width: 0.42rem; height: 0.42rem; margin-left: 0.6rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-0.2rem) rotate(45deg); transition: transform 0.2s ease; }
+  .cp-table[open] summary::after { transform: translateY(0.05rem) rotate(-135deg); }
+  .table-wrap { overflow: auto; margin-top: 0.5rem; border: 1px solid var(--line); border-radius: var(--r-m); max-width: 44rem; }
+  .data-table { width: 100%; font-size: var(--t-sm); }
+  .data-table th, .data-table td { padding: 0.6rem 0.9rem; text-align: left; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+  .data-table tbody tr:last-child > * { border-bottom: 0; }
+  .data-table thead th { color: var(--ink-3); font-weight: 650; background: var(--surface); }
+  .data-table tbody th { font-weight: 600; }
+  .data-table td:last-child, .data-table thead th:last-child { text-align: right; }
+
+  /* the eight areas, as on the report: an emerald bar for the people a typical person is ahead of */
+  .cp-areas { display: grid; gap: 2.25rem; max-width: 60rem; margin-top: var(--space-7); }
+  .cp-area-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0.8rem; }
+  .cp-area-ico { width: 2.3rem; height: 2.3rem; display: grid; place-items: center; border-radius: 50%; background: var(--surface-3); color: var(--ink-2); }
+  .cp-area-ico svg { width: 1.2rem; height: 1.2rem; }
+  .cp-area-name { font-size: var(--t-lg); font-weight: 700; letter-spacing: -0.01em; }
+  .cp-area-val { text-align: right; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .cp-area-val b { font-size: var(--t-lg); font-weight: 750; }
+  .cp-area-sub { color: var(--ink-3); font-size: var(--t-sm); margin-left: 0.4rem; }
+  .cp-area-pre { color: var(--ink-3); font-size: var(--t-sm); margin-right: 0.4rem; }
+  .cp-bar { height: 0.7rem; background: var(--surface-3); border-radius: 0 6px 6px 0; margin-block: 0.75rem; overflow: hidden; }
+  .cp-bar span { display: block; height: 100%; background: var(--series-1); border-radius: 0 6px 6px 0; }
+  .cp-area-text { color: var(--ink-2); max-width: 52rem; }
+  .cp-q { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--ink-3); font-size: var(--t-xs); margin-left: 0.3rem; white-space: nowrap; }
+  .cp-q::before { content: ""; width: 0.45rem; height: 0.45rem; border-radius: 50%; background: var(--ink-3); }
+  .cp-q-strong::before { background: var(--ahead); }
+  .cp-q-good::before { background: var(--accent); }
+  .cp-q-rough::before { background: var(--you); }
+  @media (max-width: 560px) { .cp-area-val { grid-column: 1 / -1; text-align: left; } }
+
+  /* countries close by income */
+  .cp-near tr.me > * { background: color-mix(in srgb, var(--context) 14%, transparent); color: var(--ink); }
+  .cp-near tr.me th { font-weight: 750; }
+
+  /* sources */
+  .cp-src-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: var(--space-4) var(--space-6); margin-top: var(--space-6); max-width: 60rem; }
+  .cp-src-list { align-items: start; }
+  .cp-src-list li { display: grid; gap: 0.15rem; }
+  .cp-src-list a { font-weight: 600; }
+
+  .cp-all { margin-top: var(--space-4); font-size: var(--t-sm); font-weight: 650; }
+
+  /* the list of every country */
+  .ci-hero .lede { margin-top: var(--space-4); }
+  .ci-wrap { margin-top: var(--space-6); max-width: 40rem; }
+  .data-table .num { text-align: right; }
+  /* "Ahead of 5.3%" stays on one line; a long country name wraps instead */
+  .ci-table td:last-child { white-space: nowrap; }
+  @media (max-width: 30rem) {
+    .ci-table { font-size: var(--t-xs); }
+    .ci-table th, .ci-table td { padding-inline: 0.5rem; }
+  }
+  /* the smallest phones: wrapping beats a table that scrolls sideways */
+  @media (max-width: 21rem) { .ci-table td:last-child { white-space: normal; } }
+
+  .cp-end h2 { font-size: var(--t-2xl); }
+  .cp-end .read { margin-top: var(--space-2); }
+}

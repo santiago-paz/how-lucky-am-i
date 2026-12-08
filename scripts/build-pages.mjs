@@ -1,5 +1,5 @@
-// Writes the page's words into the HTML: English in index.html and Spanish in es/index.html. It also writes
-// robots.txt, sitemap.xml and site.webmanifest.
+// Writes the page's words into the HTML: English in index.html and Spanish in es/index.html. It also writes one page
+// per country in each language (scripts/lib/country-pages.mjs), robots.txt, sitemap.xml and site.webmanifest.
 //
 // The page draws its text with scripts. Search engines and link previews read the HTML first, and many of them never
 // run the scripts. This script runs the page's own translations and its "Sources and method" code in Node and writes
@@ -14,6 +14,9 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import vm from 'node:vm';
+import { countryPages } from './lib/country-pages.mjs';
+
+export { COUNTRY_LANGS, countryPath, countryFile, indexPath, indexFile } from './lib/country-pages.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -33,11 +36,11 @@ const DEFAULT_LANG = 'en';
 // The main sources, named in the structured data. "Sources and method" on the page lists all of them.
 const MAIN_SOURCES = ['pip', 'wdi', 'wgi', 'wpp', 'ubs', 'uhc', 'hdr', 'ilo', 'jmp'];
 
-// The scripts that make the words, in the order the page loads them.
+// The scripts that make the words and the figures, in the order the page loads them.
 const SCRIPTS = [
-  'assets/js/data/world.js', 'assets/js/util.js', 'assets/js/i18n.js',
+  'assets/js/data/world.js', 'assets/js/data/passports.js', 'assets/js/util.js', 'assets/js/i18n.js',
   'assets/js/i18n.en.js', 'assets/js/i18n.es.js', 'assets/js/i18n.results.en.js', 'assets/js/i18n.results.es.js',
-  'assets/js/sources.js', 'assets/js/method.js',
+  'assets/js/sources.js', 'assets/js/model.js', 'assets/js/ui.js', 'assets/js/method.js',
 ];
 
 // ---------- a tiny stand-in for the DOM: enough for HLIA.util.el() ----------
@@ -73,6 +76,8 @@ function loadSite() {
     querySelector: () => null,
     querySelectorAll: () => [],
     getElementById: () => null,
+    addEventListener() {},
+    body: new VNode('body'),
     title: '',
   };
   const sandbox = { document, console };
@@ -208,14 +213,17 @@ function page(template, H, lang) {
   return s;
 }
 
-function sitemap() {
-  const alts = [...Object.entries(PAGES).map(([l, p]) => [l, ORIGIN + p.path]), ['x-default', ORIGIN + PAGES[DEFAULT_LANG].path]];
-  const links = alts.map(([l, href]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${href}"/>`).join('\n');
-  const urls = Object.values(PAGES).map((p) => `  <url>\n    <loc>${ORIGIN + p.path}</loc>\n${links}\n  </url>`).join('\n');
+// Each group is one page in every language, by language: the main page, then one group per country.
+function sitemap(groups) {
+  const urls = groups.flatMap((g) => {
+    const alts = [...Object.entries(g), ['x-default', g[DEFAULT_LANG]]];
+    const links = alts.map(([l, path]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${ORIGIN + path}"/>`).join('\n');
+    return Object.values(g).map((path) => `  <url>\n    <loc>${ORIGIN + path}</loc>\n${links}\n  </url>`);
+  }).join('\n');
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls}\n</urlset>\n`;
 }
 
-const robots = () => `# Every page is open to search engines. The sitemap lists the page in each language.
+const robots = () => `# Every page is open to search engines. The sitemap lists every page in each language.
 User-agent: *
 Allow: /
 
@@ -235,13 +243,19 @@ function manifest(H) {
   }, null, 2) + '\n';
 }
 
-// Every file this script makes, by path, with its contents.
-export function buildAll() {
+// Every file this script makes, by path, with its contents. Every country in the data gets a page; a script can pass
+// a shorter list to look at a few without the rest.
+export function buildAll(only) {
   const H = loadSite();
   const template = readFileSync(join(ROOT, 'index.html'), 'utf8');
   const out = {};
   for (const lang of Object.keys(PAGES)) out[PAGES[lang].file] = page(template, H, lang);
-  out['sitemap.xml'] = sitemap();
+  // a country page's footer, with the link to the list of countries as seen from that page
+  const foot = (l, countries) => { H.i18n.setLang(l, { silent: true }); return '\n' + H.method.foot(countries).map(html).join('\n') + '\n'; };
+  const ids = only || H.model.countries.map((c) => c.id);
+  const countries = countryPages(H, { ORIGIN, NAME, escText, escAttr, ogImage, foot }, ids);
+  Object.assign(out, countries.files);
+  out['sitemap.xml'] = sitemap([Object.fromEntries(Object.entries(PAGES).map(([l, p]) => [l, p.path])), ...countries.entries]);
   out['robots.txt'] = robots();
   out['site.webmanifest'] = manifest(H);
   return out;
@@ -255,15 +269,22 @@ export function stale(out = buildAll()) {
   });
 }
 
+// A list of files for the console. Hundreds of country pages are counted rather than named.
+function brief(files) {
+  const pages = files.filter((f) => /^(country|es\/pais)\//.test(f));
+  if (pages.length <= 5) return files.join(', ');
+  return [...files.filter((f) => !pages.includes(f)), `${pages.length} files in country/ and es/pais/`].join(', ');
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const check = process.argv.includes('--check');
   const out = buildAll();
   const old = stale(out);
   if (check) {
-    if (old.length) { console.error(`Out of date: ${old.join(', ')}. Run npm run build:pages.`); process.exit(1); }
+    if (old.length) { console.error(`Out of date: ${brief(old)}. Run npm run build:pages.`); process.exit(1); }
     console.log('The pages are up to date.');
   } else {
     for (const f of old) { mkdirSync(dirname(join(ROOT, f)), { recursive: true }); writeFileSync(join(ROOT, f), out[f]); }
-    console.log(old.length ? `Wrote ${old.join(', ')}` : 'The pages were already up to date.');
+    console.log(old.length ? `Wrote ${brief(old)}.` : 'The pages were already up to date.');
   }
 }

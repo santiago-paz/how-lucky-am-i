@@ -21,9 +21,10 @@ const stageOnly = args.includes('--stage-only');
 const built = spawnSync(process.execPath, ['scripts/build-pages.mjs'], { stdio: 'inherit' });
 if (built.status !== 0) process.exit(1);
 
-// the pages, then what is asked for by name: the robots rules, the sitemap, the icons, the app manifest and the file
-// that proves to Google Search Console that this site is ours (remove it and the site loses its verified owner)
-const TOP = ['index.html', 'es', 'robots.txt', 'sitemap.xml', 'favicon.ico', 'favicon.svg', 'apple-touch-icon.png',
+// the pages (es/ also holds the Spanish country pages), then what is asked for by name: the robots rules, the sitemap,
+// the icons, the app manifest and the file that proves to Google Search Console that this site is ours (remove it and
+// the site loses its verified owner)
+const TOP = ['index.html', 'es', 'country', 'robots.txt', 'sitemap.xml', 'favicon.ico', 'favicon.svg', 'apple-touch-icon.png',
   'site.webmanifest', 'google1f53a7cd921c93f8.html', 'vercel.json'];
 
 rmSync(OUT, { recursive: true, force: true });

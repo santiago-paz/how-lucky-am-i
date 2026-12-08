@@ -91,6 +91,18 @@
     return !!(S.a.residence && S.a.passports.length && S.a.education && S.a.health && S.a.tenure);
   }
 
+  // A country page sends its visitors here as ?country=ARG#/wizard, so the questions open with that country picked.
+  // The address then drops the country, so a reload never undoes a change the visitor makes later.
+  function pickFromAddress() {
+    let params;
+    try { params = new URLSearchParams(location.search); } catch (e) { return; }
+    if (!params.has('country')) return;
+    S.pick(params.get('country'));
+    params.delete('country');
+    const q = params.toString();
+    try { history.replaceState(history.state, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* a file:// page may refuse */ }
+  }
+
   // The "pause motion" button in the bar. The choice is kept for the next visit.
   function setMotion(off, { save = true } = {}) {
     const root = document.documentElement;
@@ -112,6 +124,7 @@
 
     HLIA.wizard.init();
     S.load();
+    pickFromAddress();
     if (!S.a.residence) {
       const g = S.guessCountry();
       if (g) { S.a.residence = g; S.a.passports = [g]; }

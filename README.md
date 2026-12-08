@@ -25,7 +25,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173 for the English page or http://localhost:5173/es/ for the Spanish one. The site has no runtime dependencies and no build step to view. The data files, the 3D bundle and both pages are committed, so it also works on any static host. After you change the page's words or `index.html`, run `npm run build:pages` (see "Search engines" below).
+Then open http://localhost:5173 for the English page or http://localhost:5173/es/ for the Spanish one. The site has no runtime dependencies and no build step to view. The data files, the 3D bundle and all the pages are committed, so it also works on any static host. After you change the page's words or `index.html`, run `npm run build:pages` (see "Search engines" below).
 
 Open the page through the server, not as a `file://` link. Some browsers refuse to load fonts from `file://`.
 
@@ -63,7 +63,7 @@ npm test             # 15 tests
 
 ## Put it online
 
-The site is plain files, so any static host works. It is live at https://howluckyami.app. For Vercel, this repo has a small script. It builds the pages first, then uploads only what the site serves: `index.html`, `es/`, `assets/`, and the files that browsers and search engines ask for by name (`robots.txt`, `sitemap.xml`, the icons, `site.webmanifest` and the Google verification file). The notes, scripts, tests and raw data stay private.
+The site is plain files, so any static host works. It is live at https://howluckyami.app. For Vercel, this repo has a small script. It builds the pages first, then uploads only what the site serves: `index.html`, `es/`, `country/`, `assets/`, and the files that browsers and search engines ask for by name (`robots.txt`, `sitemap.xml`, the icons, `site.webmanifest` and the Google verification file). The notes, scripts, tests and raw data stay private.
 
 ```bash
 vercel link --yes --project how-lucky-am-i   # once, to tie this folder to a Vercel project
@@ -72,13 +72,15 @@ npm run deploy -- --preview                  # a preview deploy
 npm run deploy -- --stage-only               # only build .deploy/, to look at what would go up
 ```
 
-`vercel.json` holds the headers (long caching for the fonts, and two safe defaults for every file) and one redirect, from `/es` to `/es/`.
+`vercel.json` holds the headers (long caching for the fonts, and two safe defaults for every file), a redirect from `/es` to `/es/`, and `trailingSlash`. That sends an address without its last slash, such as `/country/argentina`, on to the one with it.
 
 ## Search engines
 
 Each language has its own address: `/` is English and `/es/` is Spanish. Search engines index both, and the `hreflang` links in each page tell them which one to show to whom. The language switch is two plain links. A click switches the page in place and keeps the answers, and the address follows. A visitor who reads Spanish and opens `/` goes on to `/es/` before anything is drawn. The page checks their own pick on the switch first, then the browser's language.
 
-The page draws its words with scripts, but many crawlers and link previews never run them. `npm run build:pages` (`scripts/build-pages.mjs`) runs the page's own translation and "Sources and method" code in Node and writes the result into the HTML. That covers the heading, the intro, the method section with its source list, the footer, the title, the description, the link preview tags and the structured data (schema.org `WebSite`, `WebApplication` and `Person`). The same run writes `robots.txt`, `sitemap.xml` and `site.webmanifest`. Edit `index.html` and `assets/js/i18n.*.js`; never edit `es/index.html` by hand, because the build makes it from `index.html`. `npm test` fails when a page is out of date, and `npm run deploy` builds the pages before it uploads. Because the heading is in the HTML, it shows before the scripts arrive, and nothing moves when they run.
+The page draws its words with scripts, but many crawlers and link previews never run them. `npm run build:pages` (`scripts/build-pages.mjs`) runs the page's own translation and "Sources and method" code in Node and writes the result into the HTML. That covers the heading, the intro, the method section with its source list, the footer, the title, the description, the link preview tags and the structured data (schema.org `WebSite`, `WebApplication` and `Person`). The same run writes `robots.txt`, `sitemap.xml` and `site.webmanifest`. The sitemap lists every page with its other language. Edit `index.html` and `assets/js/i18n.*.js`; never edit `es/index.html` by hand, because the build makes it from `index.html`. `npm test` fails when a page is out of date, and `npm run deploy` builds the pages before it uploads. Because the heading is in the HTML, it shows before the scripts arrive, and nothing moves when they run.
+
+Each country has a page of its own in both languages, such as `/country/argentina/` and `/es/pais/argentina/`. The same build makes them from the site's data. A page says where a typical person in that country stands among everyone alive, how its incomes spread across the world's, how it does in the eight areas, which countries have a similar median income, and where each figure comes from. The pages need no script. The button on each one opens the questions with that country already picked (`/?country=ARG#/wizard`). Every country in the data gets a page. `/country/` and `/es/pais/` list them all, with each one's median income and the place of a typical person, and the footer of every page links there. The code is in `scripts/lib/country-pages.mjs`, the words in `scripts/lib/country-copy.mjs` and the styles in `assets/css/country.css`. Some names read differently inside a sentence, such as "the Netherlands" or "el Reino Unido": `IN_TEXT` in the words file lists them. The tests read every page, so a change that breaks one fails `npm test` before it ships.
 
 `npm run build:icons` (`scripts/make-icons.mjs`) draws the icon into `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` and `assets/icons/`.
 
@@ -94,10 +96,12 @@ When the link is shared (LinkedIn, WhatsApp, Slack, X), the picture comes from `
 index.html            the page, in English (edit this one)
 es/index.html         the page in Spanish, made from index.html by npm run build:pages
 robots.txt            crawler rules and the sitemap's address (made by npm run build:pages)
-sitemap.xml           both pages and their languages (made by npm run build:pages)
+sitemap.xml           every page and its languages (made by npm run build:pages)
+country/              the list of countries and a page for each one, in English (made by npm run build:pages)
+es/pais/              the same in Spanish
 favicon.*, apple-touch-icon.png, site.webmanifest, assets/icons/   the icon and the app manifest
 google1f53a7cd921c93f8.html   proves ownership to Google Search Console
-assets/css/           tokens, base, components, scenes, results
+assets/css/           tokens, base, components, scenes, results, country
 assets/js/            the app, one file per job (model, wizard, results, share, and so on)
 assets/js/data/       generated data
 assets/js/vendor/     the lottie-web player, with its licence
@@ -105,6 +109,7 @@ assets/lottie/        the Lottie animations
 assets/src/           source of the 3D bundle (the globe, and the pyramid and tower charts)
 assets/fonts/         Mona Sans and Newsreader, with their licences
 scripts/              fetch, build and deploy scripts, and the link preview card
+scripts/lib/          the country pages: how they are made, and their words
 data/curated/         hand-checked inputs
 research/             research notes with sources
 docs/design.md        the design plan

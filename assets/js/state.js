@@ -55,6 +55,18 @@
       }
       return null;
     },
+    // A country page links to the questions with its country already picked (?country=ARG). The visitor chose it by
+    // following that link, so it is not the browser's guess. A different country starts the questions from the first
+    // step. As with a pick from the list, the passports follow the country of birth unless the visitor chose their own.
+    pick(id) {
+      const c = model.byId[String(id || '').toUpperCase()];
+      if (!c) return false;
+      if (this.a.residence !== c.id) { this.a.residence = c.id; this.step = 1; }
+      if (!this.passportsTouched) this.a.passports = [this.birthId()];
+      this.residenceTouched = true;
+      this.save();
+      return true;
+    },
     birthId() { return this.a.sameBirth ? this.a.residence : this.a.birth || this.a.residence; },
 
     // Which of the eight areas have enough answers to be counted.

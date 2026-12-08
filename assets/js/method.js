@@ -46,11 +46,14 @@
   }
   // who made it, and where the code is (build-pages.mjs puts the same name and links in the page's structured data)
   const LINKS = { author: 'Santiago Paz', linkedin: 'https://www.linkedin.com/in/santiago-paz', github: 'https://github.com/santiago-paz', repo: 'https://github.com/santiago-paz/how-lucky-am-i' };
-  function foot() {
+  // `countries` is the address of the list of countries. The main page links to it from the site's root, as its
+  // language switch does; build-pages.mjs passes a relative one for the country pages.
+  function foot(countries) {
     const out = (href, text) => el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, text);
     return [
       el('p', null, t('foot.privacy')),
       el('p', null, t('foot.data')),
+      el('p', { class: 'foot-links' }, el('a', { href: countries || (i18n.lang === 'es' ? '/es/pais/' : '/country/') }, t('foot.countries'))),
       el('p', { class: 'foot-links' }, el('span', null, t('foot.by')), out(LINKS.linkedin, 'LinkedIn'), out(LINKS.repo, t('foot.repo'))),
     ];
   }

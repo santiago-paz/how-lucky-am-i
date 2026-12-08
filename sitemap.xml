@@ -12,4 +12,2404 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/"/>
   </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/afghanistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/afghanistan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/afganistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/afghanistan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/afganistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/afghanistan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/afganistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/afghanistan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/albania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/albania/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/albania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/albania/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/albania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/albania/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/albania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/albania/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/algeria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/algeria/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/argelia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/algeria/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/argelia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/algeria/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/argelia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/algeria/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/andorra/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/andorra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/andorra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/andorra/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/andorra/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/andorra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/andorra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/andorra/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/angola/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/angola/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/angola/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/angola/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/angola/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/angola/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/angola/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/angola/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/antigua-and-barbuda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/antigua-and-barbuda/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/antigua-y-barbuda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/antigua-and-barbuda/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/antigua-y-barbuda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/antigua-and-barbuda/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/antigua-y-barbuda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/antigua-and-barbuda/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/argentina/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/argentina/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/argentina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/argentina/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/argentina/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/argentina/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/argentina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/argentina/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/armenia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/armenia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/armenia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/armenia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/armenia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/armenia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/armenia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/armenia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/australia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/australia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/australia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/australia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/australia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/australia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/australia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/australia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/austria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/austria/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/austria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/austria/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/austria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/austria/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/austria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/austria/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/azerbaijan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/azerbaijan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/azerbaiyan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/azerbaijan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/azerbaiyan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/azerbaijan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/azerbaiyan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/azerbaijan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/bahamas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bahamas/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bahamas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bahamas/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/bahamas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bahamas/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bahamas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bahamas/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/bahrain/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bahrain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bahrein/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bahrain/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/bahrein/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bahrain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bahrein/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bahrain/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/bangladesh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bangladesh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bangladesh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bangladesh/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/bangladesh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bangladesh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bangladesh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bangladesh/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/barbados/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/barbados/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/barbados/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/barbados/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/barbados/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/barbados/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/barbados/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/barbados/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/belarus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/belarus/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bielorrusia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/belarus/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/bielorrusia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/belarus/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bielorrusia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/belarus/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/belgium/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/belgium/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/belgica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/belgium/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/belgica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/belgium/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/belgica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/belgium/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/belize/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/belize/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/belice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/belize/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/belice/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/belize/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/belice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/belize/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/benin/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/benin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/benin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/benin/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/benin/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/benin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/benin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/benin/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/bhutan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bhutan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/butan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bhutan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/butan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bhutan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/butan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bhutan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/bolivia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bolivia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bolivia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bolivia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/bolivia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bolivia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bolivia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bolivia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/bosnia-and-herzegovina/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bosnia-and-herzegovina/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bosnia-y-herzegovina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bosnia-and-herzegovina/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/bosnia-y-herzegovina/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bosnia-and-herzegovina/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bosnia-y-herzegovina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bosnia-and-herzegovina/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/botswana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/botswana/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/botswana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/botswana/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/botswana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/botswana/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/botswana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/botswana/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/brazil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/brazil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/brasil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/brazil/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/brasil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/brazil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/brasil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/brazil/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/brunei/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/brunei/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/brunei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/brunei/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/brunei/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/brunei/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/brunei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/brunei/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/bulgaria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bulgaria/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bulgaria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bulgaria/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/bulgaria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/bulgaria/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/bulgaria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/bulgaria/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/burkina-faso/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/burkina-faso/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/burkina-faso/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/burkina-faso/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/burkina-faso/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/burkina-faso/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/burkina-faso/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/burkina-faso/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/burundi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/burundi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/burundi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/burundi/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/burundi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/burundi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/burundi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/burundi/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/cambodia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/cambodia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/camboya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/cambodia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/camboya/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/cambodia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/camboya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/cambodia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/cameroon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/cameroon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/camerun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/cameroon/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/camerun/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/cameroon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/camerun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/cameroon/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/canada/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/canada/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/canada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/canada/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/canada/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/canada/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/canada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/canada/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/cape-verde/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/cape-verde/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/cabo-verde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/cape-verde/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/cabo-verde/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/cape-verde/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/cabo-verde/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/cape-verde/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/central-african-republic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/central-african-republic/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/republica-centroafricana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/central-african-republic/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/republica-centroafricana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/central-african-republic/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/republica-centroafricana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/central-african-republic/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/chad/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/chad/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/chad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/chad/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/chad/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/chad/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/chad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/chad/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/chile/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/chile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/chile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/chile/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/chile/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/chile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/chile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/chile/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/china/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/china/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/china/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/china/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/china/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/china/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/china/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/china/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/colombia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/colombia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/colombia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/colombia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/colombia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/colombia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/colombia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/colombia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/comoros/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/comoros/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/comoras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/comoros/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/comoras/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/comoros/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/comoras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/comoros/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/congo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/congo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/congo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/congo/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/congo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/congo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/congo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/congo/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/costa-rica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/costa-rica/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/costa-rica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/costa-rica/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/croatia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/croatia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/croacia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/croatia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/croacia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/croatia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/croacia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/croatia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/cuba/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/cuba/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/cuba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/cuba/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/cuba/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/cuba/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/cuba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/cuba/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/cyprus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/cyprus/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/chipre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/cyprus/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/chipre/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/cyprus/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/chipre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/cyprus/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/czechia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/czechia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/chequia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/czechia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/chequia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/czechia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/chequia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/czechia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/denmark/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/denmark/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/dinamarca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/denmark/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/dinamarca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/denmark/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/dinamarca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/denmark/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/djibouti/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/djibouti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/djibouti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/djibouti/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/djibouti/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/djibouti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/djibouti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/djibouti/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/dominica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/dominica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/dominica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/dominica/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/dominica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/dominica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/dominica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/dominica/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/dominican-republic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/dominican-republic/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/republica-dominicana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/dominican-republic/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/republica-dominicana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/dominican-republic/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/republica-dominicana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/dominican-republic/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/dr-congo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/dr-congo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/republica-democratica-del-congo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/dr-congo/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/republica-democratica-del-congo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/dr-congo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/republica-democratica-del-congo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/dr-congo/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/ecuador/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ecuador/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/ecuador/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ecuador/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/ecuador/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ecuador/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/ecuador/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ecuador/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/egypt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/egypt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/egipto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/egypt/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/egipto/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/egypt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/egipto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/egypt/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/el-salvador/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/el-salvador/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/el-salvador/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/el-salvador/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/el-salvador/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/el-salvador/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/el-salvador/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/el-salvador/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/equatorial-guinea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/equatorial-guinea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/guinea-ecuatorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/equatorial-guinea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/guinea-ecuatorial/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/equatorial-guinea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/guinea-ecuatorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/equatorial-guinea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/eritrea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/eritrea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/eritrea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/eritrea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/eritrea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/eritrea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/eritrea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/eritrea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/estonia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/estonia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/estonia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/estonia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/estonia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/estonia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/estonia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/estonia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/eswatini/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/eswatini/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/esuatini/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/eswatini/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/esuatini/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/eswatini/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/esuatini/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/eswatini/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/ethiopia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ethiopia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/etiopia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ethiopia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/etiopia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ethiopia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/etiopia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ethiopia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/fiji/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/fiji/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/fiyi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/fiji/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/fiyi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/fiji/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/fiyi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/fiji/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/finland/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/finland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/finlandia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/finland/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/finlandia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/finland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/finlandia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/finland/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/france/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/france/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/francia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/france/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/francia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/france/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/francia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/france/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/gabon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/gabon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/gabon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/gabon/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/gabon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/gabon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/gabon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/gabon/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/gambia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/gambia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/gambia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/gambia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/gambia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/gambia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/gambia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/gambia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/georgia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/georgia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/georgia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/georgia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/georgia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/georgia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/georgia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/georgia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/germany/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/germany/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/alemania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/germany/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/alemania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/germany/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/alemania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/germany/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/ghana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ghana/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/ghana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ghana/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/ghana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ghana/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/ghana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ghana/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/greece/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/greece/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/grecia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/greece/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/grecia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/greece/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/grecia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/greece/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/grenada/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/grenada/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/grenada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/grenada/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/grenada/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/grenada/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/grenada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/grenada/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/guatemala/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/guatemala/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/guatemala/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/guatemala/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/guinea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/guinea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/guinea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/guinea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/guinea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/guinea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/guinea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/guinea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/guinea-bissau/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/guinea-bissau/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/guinea-bisau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/guinea-bissau/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/guinea-bisau/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/guinea-bissau/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/guinea-bisau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/guinea-bissau/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/guyana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/guyana/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/guyana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/guyana/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/guyana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/guyana/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/guyana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/guyana/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/haiti/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/haiti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/haiti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/haiti/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/haiti/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/haiti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/haiti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/haiti/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/honduras/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/honduras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/honduras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/honduras/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/honduras/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/honduras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/honduras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/honduras/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/hong-kong/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/hong-kong/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/hong-kong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/hong-kong/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/hong-kong/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/hong-kong/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/hong-kong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/hong-kong/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/hungary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/hungary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/hungria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/hungary/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/hungria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/hungary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/hungria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/hungary/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/iceland/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/iceland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/islandia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/iceland/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/islandia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/iceland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/islandia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/iceland/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/india/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/india/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/india/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/india/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/india/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/india/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/india/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/india/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/indonesia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/indonesia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/indonesia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/indonesia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/indonesia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/indonesia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/indonesia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/indonesia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/iran/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/iran/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/iran/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/iran/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/iran/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/iran/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/iran/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/iran/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/iraq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/iraq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/irak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/iraq/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/irak/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/iraq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/irak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/iraq/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/ireland/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ireland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/irlanda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ireland/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/irlanda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ireland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/irlanda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ireland/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/israel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/israel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/israel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/israel/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/israel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/israel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/israel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/israel/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/italy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/italy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/italia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/italy/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/italia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/italy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/italia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/italy/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/ivory-coast/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ivory-coast/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/costa-de-marfil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ivory-coast/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/costa-de-marfil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ivory-coast/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/costa-de-marfil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ivory-coast/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/jamaica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/jamaica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/jamaica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/jamaica/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/jamaica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/jamaica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/jamaica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/jamaica/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/japan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/japan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/japon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/japan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/japon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/japan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/japon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/japan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/jordan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/jordan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/jordania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/jordan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/jordania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/jordan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/jordania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/jordan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/kazakhstan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kazakhstan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kazajistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kazakhstan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/kazajistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kazakhstan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kazajistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kazakhstan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/kenya/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kenya/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kenia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kenya/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/kenia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kenya/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kenia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kenya/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/kiribati/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kiribati/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kiribati/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kiribati/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/kiribati/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kiribati/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kiribati/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kiribati/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/kosovo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kosovo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kosovo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kosovo/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/kosovo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kosovo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kosovo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kosovo/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/kuwait/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kuwait/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kuwait/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kuwait/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/kuwait/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kuwait/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kuwait/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kuwait/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/kyrgyzstan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kyrgyzstan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kirguizistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kyrgyzstan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/kirguizistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/kyrgyzstan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/kirguizistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/kyrgyzstan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/laos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/laos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/laos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/laos/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/laos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/laos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/laos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/laos/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/latvia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/latvia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/letonia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/latvia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/letonia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/latvia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/letonia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/latvia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/lebanon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/lebanon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/libano/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/lebanon/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/libano/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/lebanon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/libano/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/lebanon/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/lesotho/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/lesotho/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/lesotho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/lesotho/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/lesotho/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/lesotho/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/lesotho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/lesotho/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/liberia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/liberia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/liberia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/liberia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/liberia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/liberia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/liberia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/liberia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/libya/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/libya/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/libia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/libya/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/libia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/libya/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/libia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/libya/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/liechtenstein/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/liechtenstein/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/liechtenstein/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/liechtenstein/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/liechtenstein/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/liechtenstein/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/liechtenstein/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/liechtenstein/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/lithuania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/lithuania/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/lituania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/lithuania/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/lituania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/lithuania/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/lituania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/lithuania/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/luxembourg/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/luxembourg/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/luxemburgo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/luxembourg/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/luxemburgo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/luxembourg/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/luxemburgo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/luxembourg/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/macau/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/macau/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/macao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/macau/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/macao/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/macau/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/macao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/macau/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/madagascar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/madagascar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/madagascar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/madagascar/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/madagascar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/madagascar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/madagascar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/madagascar/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/malawi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/malawi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/malawi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/malawi/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/malawi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/malawi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/malawi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/malawi/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/malaysia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/malasia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/malaysia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/malasia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/malasia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/malaysia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/maldives/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/maldives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/maldivas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/maldives/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/maldivas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/maldives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/maldivas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/maldives/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/mali/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mali/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mali/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/mali/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mali/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mali/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/malta/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/malta/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/malta/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/malta/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/malta/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/malta/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/malta/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/malta/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/marshall-islands/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/marshall-islands/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/islas-marshall/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/marshall-islands/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/islas-marshall/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/marshall-islands/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/islas-marshall/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/marshall-islands/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/mauritania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mauritania/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mauritania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mauritania/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/mauritania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mauritania/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mauritania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mauritania/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/mauritius/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mauritius/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mauricio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mauritius/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/mauricio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mauritius/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mauricio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mauritius/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/mexico/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mexico/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mexico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mexico/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/mexico/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mexico/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mexico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mexico/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/micronesia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/micronesia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/micronesia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/micronesia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/micronesia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/micronesia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/micronesia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/micronesia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/moldova/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/moldova/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/moldavia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/moldova/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/moldavia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/moldova/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/moldavia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/moldova/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/monaco/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/monaco/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/monaco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/monaco/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/monaco/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/monaco/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/monaco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/monaco/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/mongolia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mongolia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mongolia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mongolia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/mongolia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mongolia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mongolia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mongolia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/montenegro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/montenegro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/montenegro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/montenegro/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/montenegro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/montenegro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/montenegro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/montenegro/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/morocco/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/morocco/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/marruecos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/morocco/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/marruecos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/morocco/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/marruecos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/morocco/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/mozambique/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mozambique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mozambique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mozambique/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/mozambique/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/mozambique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/mozambique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/mozambique/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/myanmar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/myanmar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/myanmar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/myanmar/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/myanmar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/myanmar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/myanmar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/myanmar/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/namibia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/namibia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/namibia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/namibia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/namibia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/namibia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/namibia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/namibia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/nauru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/nauru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/nauru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/nauru/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/nauru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/nauru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/nauru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/nauru/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/nepal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/nepal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/nepal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/nepal/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/nepal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/nepal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/nepal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/nepal/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/netherlands/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/paises-bajos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/netherlands/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/paises-bajos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/paises-bajos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/netherlands/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/new-zealand/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/new-zealand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/nueva-zelanda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/new-zealand/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/nueva-zelanda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/new-zealand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/nueva-zelanda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/new-zealand/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/nicaragua/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/nicaragua/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/nicaragua/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/nicaragua/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/nicaragua/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/nicaragua/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/nicaragua/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/nicaragua/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/niger/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/niger/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/niger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/niger/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/niger/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/niger/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/niger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/niger/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/nigeria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/nigeria/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/nigeria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/nigeria/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/nigeria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/nigeria/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/nigeria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/nigeria/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/north-korea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/north-korea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/corea-del-norte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/north-korea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/corea-del-norte/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/north-korea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/corea-del-norte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/north-korea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/north-macedonia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/north-macedonia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/macedonia-del-norte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/north-macedonia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/macedonia-del-norte/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/north-macedonia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/macedonia-del-norte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/north-macedonia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/norway/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/norway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/noruega/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/norway/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/noruega/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/norway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/noruega/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/norway/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/oman/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/oman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/oman/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/oman/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/oman/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/oman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/oman/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/oman/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/pakistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/pakistan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/pakistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/pakistan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/pakistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/pakistan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/pakistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/pakistan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/palau/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/palau/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/palau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/palau/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/palau/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/palau/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/palau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/palau/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/palestine/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/palestine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/palestina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/palestine/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/palestina/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/palestine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/palestina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/palestine/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/panama/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/panama/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/panama/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/panama/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/panama/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/panama/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/panama/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/panama/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/papua-new-guinea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/papua-new-guinea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/papua-nueva-guinea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/papua-new-guinea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/papua-nueva-guinea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/papua-new-guinea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/papua-nueva-guinea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/papua-new-guinea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/paraguay/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/paraguay/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/paraguay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/paraguay/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/paraguay/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/paraguay/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/paraguay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/paraguay/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/peru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/peru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/peru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/peru/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/peru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/peru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/peru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/peru/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/philippines/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/philippines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/filipinas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/philippines/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/filipinas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/philippines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/filipinas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/philippines/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/poland/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/poland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/polonia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/poland/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/polonia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/poland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/polonia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/poland/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/portugal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/portugal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/portugal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/portugal/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/portugal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/portugal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/portugal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/portugal/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/qatar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/qatar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/catar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/qatar/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/catar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/qatar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/catar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/qatar/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/romania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/romania/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/rumania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/romania/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/rumania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/romania/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/rumania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/romania/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/russia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/russia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/rusia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/russia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/rusia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/russia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/rusia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/russia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/rwanda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/rwanda/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/ruanda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/rwanda/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/ruanda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/rwanda/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/ruanda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/rwanda/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/saint-kitts-and-nevis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/saint-kitts-and-nevis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/san-cristobal-y-nieves/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/saint-kitts-and-nevis/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/san-cristobal-y-nieves/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/saint-kitts-and-nevis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/san-cristobal-y-nieves/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/saint-kitts-and-nevis/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/saint-lucia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/saint-lucia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/santa-lucia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/saint-lucia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/santa-lucia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/saint-lucia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/santa-lucia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/saint-lucia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/saint-vincent-and-the-grenadines/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/saint-vincent-and-the-grenadines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/san-vicente-y-granadinas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/saint-vincent-and-the-grenadines/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/san-vicente-y-granadinas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/saint-vincent-and-the-grenadines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/san-vicente-y-granadinas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/saint-vincent-and-the-grenadines/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/samoa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/samoa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/samoa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/samoa/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/samoa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/samoa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/samoa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/samoa/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/san-marino/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/san-marino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/san-marino/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/san-marino/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/san-marino/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/san-marino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/san-marino/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/san-marino/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/sao-tome-and-principe/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/sao-tome-and-principe/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/santo-tome-y-principe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/sao-tome-and-principe/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/santo-tome-y-principe/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/sao-tome-and-principe/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/santo-tome-y-principe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/sao-tome-and-principe/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/saudi-arabia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/arabia-saudi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/saudi-arabia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/arabia-saudi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/saudi-arabia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/arabia-saudi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/saudi-arabia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/senegal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/senegal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/senegal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/senegal/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/senegal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/senegal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/senegal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/senegal/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/serbia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/serbia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/serbia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/serbia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/serbia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/serbia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/serbia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/serbia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/seychelles/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/seychelles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/seychelles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/seychelles/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/seychelles/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/seychelles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/seychelles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/seychelles/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/sierra-leone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/sierra-leone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/sierra-leone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/sierra-leone/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/sierra-leone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/sierra-leone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/sierra-leone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/sierra-leone/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/singapore/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/singapore/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/singapur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/singapore/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/singapur/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/singapore/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/singapur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/singapore/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/slovakia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/slovakia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/eslovaquia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/slovakia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/eslovaquia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/slovakia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/eslovaquia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/slovakia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/slovenia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/slovenia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/eslovenia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/slovenia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/eslovenia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/slovenia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/eslovenia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/slovenia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/solomon-islands/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/solomon-islands/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/islas-salomon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/solomon-islands/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/islas-salomon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/solomon-islands/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/islas-salomon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/solomon-islands/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/somalia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/somalia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/somalia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/somalia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/somalia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/somalia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/somalia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/somalia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/south-africa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/south-africa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/sudafrica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/south-africa/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/sudafrica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/south-africa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/sudafrica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/south-africa/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/south-korea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/south-korea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/corea-del-sur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/south-korea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/corea-del-sur/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/south-korea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/corea-del-sur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/south-korea/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/south-sudan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/south-sudan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/sudan-del-sur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/south-sudan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/sudan-del-sur/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/south-sudan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/sudan-del-sur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/south-sudan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/spain/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/spain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/espana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/spain/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/espana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/spain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/espana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/spain/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/sri-lanka/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/sri-lanka/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/sri-lanka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/sri-lanka/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/sri-lanka/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/sri-lanka/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/sri-lanka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/sri-lanka/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/sudan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/sudan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/sudan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/sudan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/sudan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/sudan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/sudan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/sudan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/suriname/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/suriname/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/surinam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/suriname/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/surinam/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/suriname/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/surinam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/suriname/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/sweden/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/sweden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/suecia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/sweden/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/suecia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/sweden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/suecia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/sweden/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/switzerland/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/switzerland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/suiza/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/switzerland/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/suiza/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/switzerland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/suiza/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/switzerland/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/syria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/syria/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/siria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/syria/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/siria/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/syria/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/siria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/syria/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/taiwan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/taiwan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/taiwan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/taiwan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/taiwan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/taiwan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/taiwan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/taiwan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/tajikistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/tajikistan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tayikistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/tajikistan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/tayikistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/tajikistan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tayikistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/tajikistan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/tanzania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/tanzania/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tanzania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/tanzania/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/tanzania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/tanzania/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tanzania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/tanzania/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/thailand/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/thailand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tailandia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/thailand/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/tailandia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/thailand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tailandia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/thailand/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/timor-leste/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/timor-leste/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/timor-oriental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/timor-leste/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/timor-oriental/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/timor-leste/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/timor-oriental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/timor-leste/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/togo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/togo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/togo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/togo/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/togo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/togo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/togo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/togo/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/tonga/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/tonga/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tonga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/tonga/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/tonga/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/tonga/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tonga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/tonga/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/trinidad-and-tobago/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/trinidad-and-tobago/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/trinidad-y-tobago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/trinidad-and-tobago/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/trinidad-y-tobago/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/trinidad-and-tobago/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/trinidad-y-tobago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/trinidad-and-tobago/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/tunisia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/tunisia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tunez/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/tunisia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/tunez/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/tunisia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tunez/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/tunisia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/turkiye/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/turkiye/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/turquia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/turkiye/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/turquia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/turkiye/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/turquia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/turkiye/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/turkmenistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/turkmenistan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/turkmenistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/turkmenistan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/tuvalu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/tuvalu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tuvalu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/tuvalu/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/tuvalu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/tuvalu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/tuvalu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/tuvalu/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/uganda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/uganda/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/uganda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/uganda/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/uganda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/uganda/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/uganda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/uganda/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/ukraine/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ukraine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/ucrania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ukraine/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/ucrania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/ukraine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/ucrania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/ukraine/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/united-arab-emirates/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/united-arab-emirates/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/emiratos-arabes-unidos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/united-arab-emirates/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/emiratos-arabes-unidos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/united-arab-emirates/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/emiratos-arabes-unidos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/united-arab-emirates/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/united-kingdom/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/reino-unido/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/united-kingdom/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/reino-unido/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/united-kingdom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/reino-unido/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/united-kingdom/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/united-states/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/estados-unidos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/united-states/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/estados-unidos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/united-states/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/estados-unidos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/united-states/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/uruguay/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/uruguay/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/uruguay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/uruguay/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/uruguay/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/uruguay/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/uruguay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/uruguay/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/uzbekistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/uzbekistan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/uzbekistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/uzbekistan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/uzbekistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/uzbekistan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/uzbekistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/uzbekistan/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/vanuatu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/vanuatu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/vanuatu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/vanuatu/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/vanuatu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/vanuatu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/vanuatu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/vanuatu/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/vatican-city/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/vatican-city/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/ciudad-del-vaticano/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/vatican-city/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/ciudad-del-vaticano/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/vatican-city/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/ciudad-del-vaticano/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/vatican-city/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/venezuela/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/venezuela/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/venezuela/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/venezuela/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/venezuela/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/venezuela/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/venezuela/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/venezuela/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/vietnam/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/vietnam/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/vietnam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/vietnam/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/vietnam/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/vietnam/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/vietnam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/vietnam/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/yemen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/yemen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/yemen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/yemen/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/yemen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/yemen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/yemen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/yemen/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/zambia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/zambia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/zambia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/zambia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/zambia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/zambia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/zambia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/zambia/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/country/zimbabwe/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/zimbabwe/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/zimbabue/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/zimbabwe/"/>
+  </url>
+  <url>
+    <loc>https://www.howluckyami.app/es/pais/zimbabue/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.howluckyami.app/country/zimbabwe/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.howluckyami.app/es/pais/zimbabue/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.howluckyami.app/country/zimbabwe/"/>
+  </url>
 </urlset>

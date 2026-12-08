@@ -1,4 +1,4 @@
-# Every page is open to search engines. The sitemap lists the page in each language.
+# Every page is open to search engines. The sitemap lists every page in each language.
 User-agent: *
 Allow: /
 
