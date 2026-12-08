@@ -32,7 +32,13 @@
   }
   const has = (key) => dict[lang][key] != null || dict.en[key] != null;
 
+  // Each page has one language, named on <html lang>: / is English and /es/ is Spanish, so a search engine finds
+  // each one at its own address. A visitor who prefers Spanish and opens / is sent on to /es/ by a short script at
+  // the top of index.html, before anything is drawn. The saved choice and the browser's language below are only
+  // a fallback for a page that names no language.
   function detect() {
+    const page = (document.documentElement.getAttribute('lang') || '').slice(0, 2).toLowerCase();
+    if (page === 'en' || page === 'es') return page;
     let saved = null;
     try { saved = localStorage.getItem('hlia-lang'); } catch (e) { /* storage can be blocked */ }
     if (saved === 'en' || saved === 'es') return saved;
@@ -53,12 +59,14 @@
     });
   }
 
-  function setLang(l, { silent } = {}) {
+  // remember: the visitor picked this language with the switch, so the next visit to / opens in it. The language a
+  // page opens in is not saved: someone who follows a link to /es/ once has not asked for Spanish every time.
+  function setLang(l, { silent, remember } = {}) {
     if (l !== 'en' && l !== 'es') return;
     lang = l;
     document.documentElement.lang = l;
     HLIA.util.setLocale(l);
-    try { localStorage.setItem('hlia-lang', l); } catch (e) { /* ignore */ }
+    if (remember) { try { localStorage.setItem('hlia-lang', l); } catch (e) { /* ignore */ } }
     apply();
     document.title = t('meta.title');
     const desc = document.querySelector('meta[name="description"]');

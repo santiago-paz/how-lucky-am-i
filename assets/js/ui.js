@@ -43,11 +43,13 @@
   }
 
   // ---------- one shared tooltip ----------
-  const tipEl = el('div', { class: 'tip', role: 'tooltip', id: 'tip' });
+  // hidden from assistive technology while it is empty or faded out, so no tooltip without a name is left in the tree
+  const tipEl = el('div', { class: 'tip', role: 'tooltip', id: 'tip', 'aria-hidden': 'true' });
   const tip = {
     show(content, x, y) {
       tipEl.replaceChildren(...[].concat(content));
       tipEl.classList.add('on');
+      tipEl.removeAttribute('aria-hidden');
       this.move(x, y);
     },
     move(x, y) {
@@ -61,7 +63,7 @@
       tipEl.style.left = left + 'px';
       tipEl.style.top = top + 'px';
     },
-    hide() { tipEl.classList.remove('on'); },
+    hide() { tipEl.classList.remove('on'); tipEl.setAttribute('aria-hidden', 'true'); },
   };
   document.body.appendChild(tipEl);
 

@@ -25,7 +25,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173. The site has no runtime dependencies and no build step to view. The data files and the 3D bundle are committed, so it also works on any static host.
+Then open http://localhost:5173 for the English page or http://localhost:5173/es/ for the Spanish one. The site has no runtime dependencies and no build step to view. The data files, the 3D bundle and both pages are committed, so it also works on any static host. After you change the page's words or `index.html`, run `npm run build:pages` (see "Search engines" below).
 
 Open the page through the server, not as a `file://` link. Some browsers refuse to load fonts from `file://`.
 
@@ -63,7 +63,7 @@ npm test             # 15 tests
 
 ## Put it online
 
-The site is plain files, so any static host works. It is live at https://howluckyami.app. For Vercel, this repo has a small script. It uploads only `index.html` and `assets/` (not the notes, scripts, tests or raw data).
+The site is plain files, so any static host works. It is live at https://howluckyami.app. For Vercel, this repo has a small script. It builds the pages first, then uploads only what the site serves: `index.html`, `es/`, `assets/`, and the files that browsers and search engines ask for by name (`robots.txt`, `sitemap.xml`, the icons, `site.webmanifest` and the Google verification file). The notes, scripts, tests and raw data stay private.
 
 ```bash
 vercel link --yes --project how-lucky-am-i   # once, to tie this folder to a Vercel project
@@ -72,16 +72,31 @@ npm run deploy -- --preview                  # a preview deploy
 npm run deploy -- --stage-only               # only build .deploy/, to look at what would go up
 ```
 
-`vercel.json` holds the headers (long caching for the fonts, and two safe defaults for every file).
+`vercel.json` holds the headers (long caching for the fonts, and two safe defaults for every file) and one redirect, from `/es` to `/es/`.
+
+## Search engines
+
+Each language has its own address: `/` is English and `/es/` is Spanish. Search engines index both, and the `hreflang` links in each page tell them which one to show to whom. The language switch is two plain links. A click switches the page in place and keeps the answers, and the address follows. A visitor who reads Spanish and opens `/` goes on to `/es/` before anything is drawn. The page checks their own pick on the switch first, then the browser's language.
+
+The page draws its words with scripts, but many crawlers and link previews never run them. `npm run build:pages` (`scripts/build-pages.mjs`) runs the page's own translation and "Sources and method" code in Node and writes the result into the HTML. That covers the heading, the intro, the method section with its source list, the footer, the title, the description, the link preview tags and the structured data (schema.org `WebSite`, `WebApplication` and `Person`). The same run writes `robots.txt`, `sitemap.xml` and `site.webmanifest`. Edit `index.html` and `assets/js/i18n.*.js`; never edit `es/index.html` by hand, because the build makes it from `index.html`. `npm test` fails when a page is out of date, and `npm run deploy` builds the pages before it uploads. Because the heading is in the HTML, it shows before the scripts arrive, and nothing moves when they run.
+
+`npm run build:icons` (`scripts/make-icons.mjs`) draws the icon into `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` and `assets/icons/`.
+
+Google Search Console has the property `https://www.howluckyami.app/`. Two things prove it is ours: the `google-site-verification` meta tag in `index.html` and the file `google1f53a7cd921c93f8.html`. Keep both, or the property loses its verified owner. The sitemap is `https://www.howluckyami.app/sitemap.xml`. Search Console also lists a domain property, `howluckyami.app`, that is not verified yet. It would cover every address on the domain, and it needs a TXT record in the domain's DNS at Vercel: the value is in Search Console, under the property's ownership settings.
 
 ## Link preview
 
-When the link is shared (LinkedIn, WhatsApp, Slack, X), the picture comes from `assets/og/og-image.jpg`, 1200 by 630 pixels. It is drawn by `scripts/og-card.html` from the same map of people the site uses. To make it again: run `npm run dev`, open http://localhost:5173/scripts/og-card.html in a 1200 by 630 window at a device pixel ratio of 2, save a screenshot, and shrink it to 1200 by 630 as a JPEG (`ffmpeg -i shot.png -vf scale=1200:630 -q:v 2 assets/og/og-image.jpg`). The full web addresses in the `og:` tags and the canonical link of `index.html` must be the address that serves the page. Today that is `www.howluckyami.app`, because the bare domain `howluckyami.app` sends visitors on to it. The share card and the shared text carry the bare domain (`SITE` in `assets/js/share.js`), and `homepage` in `package.json` has it too. LinkedIn keeps a copy of each link for a while: to see a change at once, paste the link into https://www.linkedin.com/post-inspector/.
+When the link is shared (LinkedIn, WhatsApp, Slack, X), the picture comes from `assets/og/og-image.jpg`, 1200 by 630 pixels, and the Spanish page uses `assets/og/og-image-es.jpg`. Both are drawn by `scripts/og-card.html` from the same map of people the site uses. To make one again: run `npm run dev`, open http://localhost:5173/scripts/og-card.html (add `?lang=es` for the Spanish card) in a 1200 by 630 window at a device pixel ratio of 2, save a screenshot, and shrink it to 1200 by 630 as a JPEG (`ffmpeg -i shot.png -vf scale=1200:630 -q:v 2 assets/og/og-image.jpg`). The full web addresses in the `og:` tags, the canonical link and the `hreflang` links must be the address that serves the page. Today that is `www.howluckyami.app`, because the bare domain `howluckyami.app` sends visitors on to it. They all come from `ORIGIN` in `scripts/build-pages.mjs`. The share card and the shared text carry the bare domain (`SITE` in `assets/js/share.js`), and `homepage` in `package.json` has it too. LinkedIn keeps a copy of each link for a while: to see a change at once, paste the link into https://www.linkedin.com/post-inspector/.
 
 ## Project layout
 
 ```
-index.html            the page
+index.html            the page, in English (edit this one)
+es/index.html         the page in Spanish, made from index.html by npm run build:pages
+robots.txt            crawler rules and the sitemap's address (made by npm run build:pages)
+sitemap.xml           both pages and their languages (made by npm run build:pages)
+favicon.*, apple-touch-icon.png, site.webmanifest, assets/icons/   the icon and the app manifest
+google1f53a7cd921c93f8.html   proves ownership to Google Search Console
 assets/css/           tokens, base, components, scenes, results
 assets/js/            the app, one file per job (model, wizard, results, share, and so on)
 assets/js/data/       generated data
@@ -93,7 +108,7 @@ scripts/              fetch, build and deploy scripts, and the link preview card
 data/curated/         hand-checked inputs
 research/             research notes with sources
 docs/design.md        the design plan
-tests/                model and fuzz tests
+tests/                model, fuzz, state and page tests
 ```
 
 ## Limits
@@ -109,7 +124,7 @@ This is a rough picture. It measures luck, which means things you did not choose
 
 ## Privacy
 
-Everything runs in the browser. The page sends no request with your answers. Answers live in `sessionStorage`, so they are gone when you close the tab. Only your language and your choice to pause motion are kept between visits.
+Everything runs in the browser. The page sends no request with your answers. Answers live in `sessionStorage`, so they are gone when you close the tab. Only your pick on the language switch and your choice to pause motion are kept between visits.
 
 ## Accessibility
 

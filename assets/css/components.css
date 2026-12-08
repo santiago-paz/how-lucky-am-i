@@ -25,13 +25,15 @@
 
   /* ---- segmented control ---- */
   .seg { display: inline-flex; padding: 3px; gap: 2px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r-pill); }
-  .seg button {
+  .seg button, .seg a {
     min-height: 2.1rem; min-width: 2.4rem; padding: 0 0.9rem; border-radius: var(--r-pill);
     color: var(--ink-2); font-weight: 650; font-size: var(--t-sm);
     transition: background-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
   }
-  .seg button:hover { color: var(--ink); }
-  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  /* the language switch is two links (to / and /es/), drawn like the buttons */
+  .seg a { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+  .seg button:hover, .seg a:hover { color: var(--ink); }
+  .seg button[aria-pressed="true"], .seg a[aria-current="page"] { background: var(--ink); color: var(--bg); }
 
   /* ---- fields ---- */
   .field { display: grid; gap: 0.5rem; align-content: start; }
@@ -160,8 +162,8 @@
     .info { position: relative; }
     .info::after { content: ""; position: absolute; inset: -0.6rem; }
     /* the same for the segmented control (the language switch, the view switches) and the quiet buttons */
-    .seg button, .btn-quiet { position: relative; }
-    .seg button::after { content: ""; position: absolute; inset: -5.5px 0; }
+    .seg button, .seg a, .btn-quiet { position: relative; }
+    .seg button::after, .seg a::after { content: ""; position: absolute; inset: -5.5px 0; }
     .btn-quiet::after { content: ""; position: absolute; inset: -2px; }
     .chip button { position: relative; }
     .chip button::after { content: ""; position: absolute; inset: -0.65rem; }

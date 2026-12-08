@@ -13,11 +13,12 @@
 
   // The address of the site. The card and the shared text always carry it, wherever the page is opened from
   // (a test address means nothing to the people who see the card). The bare domain is shown because it is the
-  // one people can remember; it sends them on to the page. The link preview tags in index.html name the address
-  // that serves the page, so they differ by the "www." on purpose. If the domain changes, change SITE, those tags
-  // and "homepage" in package.json together.
+  // one people can remember; it sends them on to the page. The link preview tags in the HTML name the address
+  // that serves the page (ORIGIN in scripts/build-pages.mjs), so they differ by the "www." on purpose. If the domain
+  // changes, change SITE, ORIGIN and "homepage" in package.json together.
   const SITE = 'https://howluckyami.app';
-  const publicOrigin = () => SITE;
+  // the shared link opens the page in the language it was shared in
+  const publicOrigin = () => SITE + (i18n.lang === 'es' ? '/es/' : '');
   const publicHost = () => SITE.replace(/^https?:\/\//, '');
 
   function rr(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }

@@ -120,7 +120,7 @@
     .site-bar { padding-inline: max(0.75rem, env(safe-area-inset-left, 0px)) max(0.75rem, env(safe-area-inset-right, 0px)); }
     .wordmark { font-size: 0.95rem; }
     #restart, #motion { padding-inline: 0.4rem; min-width: 2.2rem; }
-    .bar-tools .seg button { padding-inline: 0.55rem; min-width: 2rem; }
+    .bar-tools .seg button, .bar-tools .seg a { padding-inline: 0.55rem; min-width: 2rem; }
   }
 
   main { display: block; }

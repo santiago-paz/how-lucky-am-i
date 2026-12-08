@@ -13,18 +13,21 @@
   function paintIntro() {
     $('#intro-title').textContent = t('intro.title', { pop: i18n.people(HLIA.DATA.meta.pipPop) });
   }
+  // The language switch is two links, to / and /es/. They work as plain links (for search engines, and when a
+  // script fails), but a click switches the page in place, so the answers and the report stay, and the address follows.
   function paintLang() {
-    $$('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === i18n.lang)));
+    $$('[data-lang]').forEach((a) => { if (a.dataset.lang === i18n.lang) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   }
-  // who made it, and where the code is
-  const LINKEDIN = 'https://www.linkedin.com/in/santiago-paz', REPO = 'https://github.com/santiago-paz/how-lucky-am-i';
+  function switchLang(e) {
+    const a = e.currentTarget;
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // a new tab or window: let the link go there
+    e.preventDefault();
+    if (a.dataset.lang === i18n.lang) return;
+    i18n.setLang(a.dataset.lang, { remember: true });
+    if (location.protocol !== 'file:') history.replaceState(history.state, '', a.pathname + location.search + location.hash);
+  }
   function paintFooter() {
-    const out = (href, text) => el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, text);
-    $('#foot').replaceChildren(
-      el('p', null, t('foot.privacy')),
-      el('p', null, t('foot.data')),
-      el('p', { class: 'foot-links' }, el('span', null, t('foot.by')), out(LINKEDIN, 'LinkedIn'), out(REPO, t('foot.repo'))),
-    );
+    $('#foot').replaceChildren(...HLIA.method.foot());
   }
 
   // ---------- hero hover ----------
@@ -118,7 +121,7 @@
 
     $('#start').addEventListener('click', start);
     $('#restart').addEventListener('click', restart);
-    $$('[data-lang]').forEach((b) => b.addEventListener('click', () => { i18n.setLang(b.dataset.lang); }));
+    $$('[data-lang]').forEach((a) => a.addEventListener('click', switchLang));
     HLIA.bus.on('lang', () => { paintIntro(); paintLang(); paintFooter(); });
     global.addEventListener('popstate', () => {
       // an in-page link (a nav tab, "skip to the content") is not a change of view: the browser scrolls and the page stays

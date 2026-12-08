@@ -1,7 +1,11 @@
 /* English copy. Plain words, short sentences, the plain hyphen only. */
 HLIA.i18n.add('en', {
-  'meta.title': 'How Lucky Am I?',
-  'meta.description': 'Answer a few questions and see where you stand among the 8.3 billion people alive, using public data from the World Bank, the UN and others. Your answers never leave your browser.',
+  // what search results and link previews show (scripts/build-pages.mjs writes them into the HTML); the title stays
+  // under 60 characters and the description under 160, so a search result shows them whole
+  'meta.title': 'How Lucky Am I? Where you stand among 8.3 billion people',
+  'meta.description': 'See where you stand among 8.3 billion people in income, wealth, health and passport power, with World Bank and UN data. Your answers stay in your browser.',
+  'meta.ogDescription': 'Where do you stand among 8.3 billion people? Find your place with public data.',
+  'meta.ogImageAlt': 'A map of the world made of lights, most of them emerald, with one gold light for you. Where do you stand among 8.3 billion people?',
   'skip': 'Skip to the content',
   'lang.label': 'Language',
   'bar.restart': 'Start over',

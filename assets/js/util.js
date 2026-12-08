@@ -164,5 +164,13 @@
   // Read a CSS custom property from :root as a string.
   const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
-  HLIA.util = { erf, Phi, PhiInv, clamp, lerp, sum, rng, ease, reducedMotion, tween, setLocale, fmt, topLabel, $, $$, el, svg, debounce, rafThrottle, cssVar };
+  // The address of a file the page loads later (the globe, the Lottie player), from the top of the site. It is
+  // worked out from this script's own address, because the page itself can sit one folder down (/es/), where a
+  // bare "assets/..." would point at /es/assets/.
+  const root = (() => {
+    try { const s = global.document && document.currentScript && document.currentScript.src; return s ? new URL('../../', s).href : ''; } catch (e) { return ''; }
+  })();
+  const asset = (path) => root + path;
+
+  HLIA.util = { erf, Phi, PhiInv, clamp, lerp, sum, rng, ease, reducedMotion, tween, setLocale, fmt, topLabel, $, $$, el, svg, debounce, rafThrottle, cssVar, asset };
 })(window);

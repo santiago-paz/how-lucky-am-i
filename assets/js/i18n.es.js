@@ -1,7 +1,9 @@
 /* Textos en español. Español neutro, frases cortas. */
 HLIA.i18n.add('es', {
-  'meta.title': 'How Lucky Am I?',
-  'meta.description': 'Responde unas preguntas y mira dónde estás entre los 8.300 millones de personas que viven hoy, con datos públicos del Banco Mundial, la ONU y otras fuentes. Tus respuestas no salen de tu navegador.',
+  'meta.title': 'How Lucky Am I? Tu lugar entre 8.300 millones de personas',
+  'meta.description': 'Mira dónde estás entre 8.300 millones de personas en ingresos, riqueza, salud y pasaporte, con datos del Banco Mundial y la ONU. Todo queda en tu navegador.',
+  'meta.ogDescription': '¿Dónde estás entre 8.300 millones de personas? Encuentra tu lugar con datos públicos.',
+  'meta.ogImageAlt': 'Un mapa del mundo hecho de luces, casi todas verdes, con una luz dorada que eres tú. ¿Dónde estás entre 8,3 mil millones de personas?',
   'skip': 'Saltar al contenido',
   'lang.label': 'Idioma',
   'bar.restart': 'Empezar de nuevo',

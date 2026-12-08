@@ -1,0 +1,5 @@
+# Every page is open to search engines. The sitemap lists the page in each language.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.howluckyami.app/sitemap.xml

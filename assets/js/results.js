@@ -68,7 +68,7 @@
   function load3d() {
     if (HLIA.Globe3D) return Promise.resolve(true);
     if (!webglOk()) return Promise.resolve(false);
-    if (!loading) loading = loadScript('assets/js/data/globe.js').then(() => loadScript('assets/js/globe3d.js')).then(() => !!HLIA.Globe3D).catch(() => false);
+    if (!loading) loading = loadScript(HLIA.util.asset('assets/js/data/globe.js')).then(() => loadScript(HLIA.util.asset('assets/js/globe3d.js'))).then(() => !!HLIA.Globe3D).catch(() => false);
     return loading;
   }
   // Make a 3D chart when its box first comes into view, and give it back when the report is rebuilt.

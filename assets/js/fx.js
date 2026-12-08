@@ -16,8 +16,8 @@
       document.head.appendChild(s);
     });
   }
-  const lib = () => player || (player = loadScript('assets/js/vendor/lottie_light.min.js').then(() => global.lottie || null).catch(() => null));
-  const data = (name) => files[name] || (files[name] = fetch('assets/lottie/' + name + '.json').then((r) => r.json()).catch(() => null));
+  const lib = () => player || (player = loadScript(HLIA.util.asset('assets/js/vendor/lottie_light.min.js')).then(() => global.lottie || null).catch(() => null));
+  const data = (name) => files[name] || (files[name] = fetch(HLIA.util.asset('assets/lottie/' + name + '.json')).then((r) => r.json()).catch(() => null));
   const reduced = () => HLIA.util.reducedMotion();
 
   // Play one animation inside a container. A picture already in the container (a plain icon) stays

@@ -1,4 +1,5 @@
-/* The "Sources and method" section. It stays on the page in every view. */
+/* The "Sources and method" section and the footer. Both stay on the page in every view. scripts/build-pages.mjs
+   also runs this file in Node, to write the same section and footer into the HTML for search engines. */
 (function (global) {
   'use strict';
   const HLIA = global.HLIA;
@@ -43,6 +44,17 @@
           ...groups.map((ids) => el('ul', { class: 'src-list', role: 'list' }, ...ids.map(item))),
           el('p', { class: 'small' }, t('x.rights'))))));
   }
-  HLIA.method = { build };
+  // who made it, and where the code is (build-pages.mjs puts the same name and links in the page's structured data)
+  const LINKS = { author: 'Santiago Paz', linkedin: 'https://www.linkedin.com/in/santiago-paz', github: 'https://github.com/santiago-paz', repo: 'https://github.com/santiago-paz/how-lucky-am-i' };
+  function foot() {
+    const out = (href, text) => el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, text);
+    return [
+      el('p', null, t('foot.privacy')),
+      el('p', null, t('foot.data')),
+      el('p', { class: 'foot-links' }, el('span', null, t('foot.by')), out(LINKS.linkedin, 'LinkedIn'), out(LINKS.repo, t('foot.repo'))),
+    ];
+  }
+
+  HLIA.method = { build, foot, LINKS };
   HLIA.bus.on('lang', () => { const slot = document.getElementById('method-slot'); if (slot) slot.replaceChildren(build()); });
 })(window);
